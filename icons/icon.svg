@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<linearGradient id="sqg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B398A"/><stop offset="1" stop-color="#041540"/></linearGradient>
+<filter id="sqs" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#00081c" flood-opacity="0.55"/></filter>
+
+</defs>
+<g ><rect width="1024" height="1024" fill="url(#sqg)"/>
+<g transform="translate(512 512) scale(1) translate(-512 -512)"><g filter="url(#sqs)"><path d="M476 232 V604 Q476 776 648 776 H690" fill="none" stroke="#5E8BFF" stroke-width="124" stroke-linecap="round" stroke-linejoin="round"/><path d="M310 404 H718" fill="none" stroke="#FF9A3C" stroke-width="124" stroke-linecap="round"/><circle cx="476" cy="404" r="94" fill="#FFFFFF" stroke="#0F2A63" stroke-width="34"/></g></g></g>
+</svg>

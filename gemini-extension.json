@@ -1,0 +1,10 @@
+{
+  "name": "tilaa-business",
+  "version": "1.0.0",
+  "description": "Find trains, plan public transport journeys and check station departures with tilaa Business. Sign in with OAuth on first use.",
+  "mcpServers": {
+    "tilaa": {
+      "httpUrl": "https://tilaa.app/business/mcp"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "tilaa",
+  "description": "tilaa Business for Claude Code: the MCP server and its skill.",
+  "owner": {
+    "name": "tilaa",
+    "email": "business@tilaa.app"
+  },
+  "plugins": [
+    {
+      "name": "tilaa-business",
+      "source": "./",
+      "description": "Find trains, plan public transport journeys and check station departures with tilaa Business."
+    }
+  ]
+}

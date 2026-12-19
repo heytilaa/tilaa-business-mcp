@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.tilaa/business",
+  "title": "tilaa Business",
+  "description": "Find trains, plan public transport journeys and check stops, transfers and live departure times.",
+  "version": "2.4.0",
+  "websiteUrl": "https://tilaa.app/business",
+  "icons": [
+    {
+      "src": "https://tilaa.app/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://tilaa.app/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tilaa.app/business/mcp"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "tilaa-business",
+  "displayName": "tilaa Business",
+  "version": "1.0.0",
+  "description": "Find trains, plan public transport journeys and check station departures with tilaa Business. Adds the tilaa Business MCP server (OAuth) and a skill for using its tools.",
+  "author": {
+    "name": "tilaa",
+    "email": "business@tilaa.app",
+    "url": "https://tilaa.app/business"
+  },
+  "homepage": "https://tilaa.app/business",
+  "license": "MIT",
+  "keywords": ["travel", "public-transport", "trains", "transit", "journey-planner", "mcp"],
+  "icon": "./icons/icon-512.png",
+  "documentationUrl": "https://tilaa.app/business/docs/en/agent.md",
+  "supportUrl": "https://tilaa.app/business/terms",
+  "privacyPolicyUrl": "https://tilaa.app/business/terms",
+  "termsOfServiceUrl": "https://tilaa.app/business/terms",
+  "mcpServers": {
+    "tilaa": {
+      "type": "http",
+      "url": "https://tilaa.app/business/mcp"
+    }
+  }
+}
